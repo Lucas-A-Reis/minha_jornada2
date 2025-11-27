@@ -68,6 +68,8 @@ h1{
 .icones {
     background-color: #0378A6;
     border-radius: 5px;
+    width: 30px;
+    height: 30px;
 }
 
 .icones:hover {
@@ -81,5 +83,55 @@ h1{
     justify-content: center;
     gap: 20px;
     padding: 20px;
+}
+
+.dropdown{
+    display: none;
+}
+
+@media (max-width: 900px){
+    #cabecalho {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+
+    #navegacao {
+        display: none;
+    }
+
+    .dropdown {
+        display: block;
+    }
+
+    a .icones {
+        background-color: transparent;
+    }
+
+    a .icones:hover {
+    background-color: transparent;
+    }
+
+    .link_externo {
+        background-color: transparent;
+        border: solid 1px yellow;
+        border-radius: 5px;
+    }
+    
+    .link_externo a {
+        color: yellow;
+    }
+
+    .dropdown-menu {
+        background-color: #071526;
+    }
+
+    #pagina_atual {
+        background-color: yellow;
+    }
+
+    #pagina_atual a {
+        color: #071526;
+    }
+
 }
 
