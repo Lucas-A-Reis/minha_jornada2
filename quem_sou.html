@@ -1,11 +1,104 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="css/style.css">
     <title>Document</title>
 </head>
+
 <body>
-    
+    <header id="cabecalho">
+        <h1>Minha Jornada</h1>
+        <nav id="navegacao">
+            <ul id="lista_de_links_externos">
+                <a href="index.html" target="">
+                    <li type="button" class="btn btn-outline-warning">Apresentação</li>
+                </a>
+                <a href="_self">
+                    <li type="button" class="btn btn-warning">Quem sou?</li>
+                </a>
+                <a href="por_que_dev_fullstack.html">
+                    <li type="button" class="btn btn-outline-warning">Por que Dev FullStack?</li>
+                </a>
+                <a href="o_que_aprendi.html">
+                    <li type="button" class="btn btn-outline-warning">O que aprendi?</li>
+                </a>
+                <a href="evolui_ao_longo_do_curso.html">
+                    <li type="button" class="btn btn-outline-warning">Evoluí ao longo do curso?</li>
+                </a>
+                <a href="com_qual_parte_mais_me_identifiquei.html">
+                    <li type="button" class="btn btn-outline-warning">Com qual parte mais me identifiquei?</li>
+                </a>
+                <a href="estou_preparado_para_o_mercado.html">
+                    <li type="button" class="btn btn-outline-warning">Estou preparado para o mercado?</li>
+                </a>
+                <a href="proximos_passos.html">
+                    <li type="button" class="btn btn-outline-warning">Próximos passos</li>
+                </a>
+            </ul>
+        </nav>
+        <div class="dropdown">
+            <a class="btn btn-warning dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                <img class=icones src="img/icons/menu-burger-horizontal-svgrepo-com.svg" alt="">
+            </a>
+
+            <ul class="dropdown-menu">
+                <li class="link_externo"><a class="dropdown-item" href="index.html"
+                        target="">Apresentação</a></li>
+                <li class="link_externo" id="pagina_atual"><a class="dropdown-item" href="quem_sou.html" target="">Quem sou?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="por_que_dev_fullstack.html">Por que Dev
+                        FullStack?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="o_que_aprendi.html">O que aprendi?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="evolui_ao_longo_do_curso.html">Evoluí ao longo
+                        do curso?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="com_qual_parte_mais_me_identifiquei.html">Com
+                        qual parte mais me identifiquei?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="estou_preparado_para_o_mercado.html">Estou
+                        preparado para o mercado?</a></li>
+                <li class="link_externo"><a class="dropdown-item" href="proximos_passos.html">Proximos passos</a></li>
+
+            </ul>
+        </div>
+    </header>
+    <main id="conteudo_principal">
+        <section id="caixa-de-texto-maior">
+            <section>
+            <h2>Apresentação</h2>
+            <p>Meu nome é Lucas Aguiar. Tenho 20 anos e vou, por enquanto, construir sites para pequenos negócios e projetos pessoais. Assim pretendo consolidar conhecimentos e habilidades da profissão através da experiência prática, do estudo auto-didata e do contato com profissionais já qualificados. Posteriormente, buscarei uma formação superior em desenvolvimento de sistemas ou ciência de dados a fim de conseguir um emprego mais estável, embora seja difícil conciliar esse projeto com outros objetivos meus (na área de ensino e de tradução de filosofia antiga e de línguas clássicas) .</p>
+            </section>
+            <section>
+            <h2>Interesses na área de TI</h2>
+            <p>Ainda não posso apontar especificamente quais são minhas preferências entre as tecnologias e linguagens,
+                uma vez que ainda não aprendi nem quantidade e nem profundidade suficientes para comparar os prós e
+                contras de cada uma. Mas, mesmo não conhecendo bem as ferramentas e a maneira de fazer, eu posso dizer
+                que eu quero sim construir e dar manutenção em sites e aplicações, pois é muito gratificante ver o
+                programa funcionando depois de gastar tempo concentrado montando o código. Durante o curso eu realmente me diverti (e também passei muita raiva) tentando resolver problemas usando html, css, javascript, sql e php. Além disso, há uns anos eu
+                gostava de fazer jogos simples em engines como Construct 2, Godot, Game Maker etc. <br> As modelagens, em
+                especial, foram um novo interesse que me apareceu em meio as novidades que o curso trouxe pra mim. Me
+                refiro tanto a modelagem lógica e a conceitual do Banco de Dados quanto a modelagem das classes na
+                Programação Orientada a Objetos. É muito difícil (e por isso mesmo instigante) o processo de abstrair
+                situações do mundo real e representá-las nesses sistemas pré-definidos, mas o mais legal é que no final
+                isso vai servir para efetivamente resolver problemas e otimizar o funcionamento de alguma empresa (ou de
+                seja lá o que for).</p>
+                </section>
+        
+        </main>
+
+
+        <footer id="rodape">
+            <a class="icones" href="https://www.instagram.com/lucasaguiar_50/">
+                <img src="img/icons/instagram-brands-solid.svg" alt="logo do instagram"></a>
+            <a class="icones" href=""><img src="img/icons/whatsapp-brands-solid-full.svg" alt="logo do whathsapp"></a>
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
+            </script>
 </body>
+
 </html>
